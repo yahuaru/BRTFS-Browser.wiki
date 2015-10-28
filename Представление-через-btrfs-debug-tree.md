@@ -1,4 +1,6 @@
 ![Представление примера дерева](https://www.lucidchart.com/publicSegments/view/6476aa22-7b3e-4765-a5ff-a3e8f95b2714/image.png)
+
+Вывод btrfs-debug-tree
 <pre>
 node 4198400 level 1 items 2 free 119 generation 14 owner 1
 fs uuid 2ee028c7-a010-48a8-b91d-2852e6e0e441
