@@ -15,8 +15,8 @@
 python3
 graphviz
 pyparsing
-(pip install graphviz
-pip install pyparsing)
+
+(pip install graphviz, pip install pyparsing)
 
 Запуск скрипта имеет тот же что запуск btrfs-debug-tree
 
