@@ -10,3 +10,14 @@
 ### Links
 
   * http://domino.research.ibm.com/library/cyberdig.nsf/papers/6E1C5B6A1B6EDD9885257A38006B6130/$File/rj10501.pdf
+
+### Зависимости:
+python3
+graphviz
+pyparsing
+(pip install graphviz
+pip install pyparsing)
+
+Запуск скрипта имеет тот же что запуск btrfs-debug-tree
+python btrfs_graph.py "ключ" "устройстово"
+Пример python btrfs_graph.py -d /dev/sdb1
