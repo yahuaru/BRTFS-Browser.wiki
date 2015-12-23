@@ -20,7 +20,7 @@ pyparsing
 
 Запуск скрипта имеет тот же что запуск btrfs-debug-tree
 
-python btrfs_graph.py "ключ" "устройстово"
+python btrfs_graph.py "устройстово" "путь до файла"
 
 ###Пример 
-python btrfs_graph.py -d /dev/sdb1
+python btrfs_graph.py /dev/sdb1 sample/sample.txt
