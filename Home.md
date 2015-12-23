@@ -18,7 +18,7 @@ pyparsing
 
 (pip install graphviz, pip install pyparsing)
 
-Запуск скрипта имеет тот же что запуск btrfs-debug-tree
+Запуск скрипта:
 
 python btrfs_graph.py "устройстово" "путь до файла"
 
