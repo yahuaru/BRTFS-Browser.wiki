@@ -52,4 +52,5 @@ GUI требует от пользователя ввода
 
 ####Результат выполнения
 
-![](http://s13.postimg.org/h7n52sqme/fire_gv_dot_gv_dot.jpg)
+http://s13.postimg.org/h7n52sqme/fire_gv_dot_gv_dot.jpg   
+http://s2.postimg.org/wvbj6w8a0/out_gv_dot_gv_dot.jpg
